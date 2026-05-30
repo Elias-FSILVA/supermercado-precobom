@@ -49,7 +49,6 @@ int main(void) {
 
         if (tempo % INTERVALO_EXIBICAO_STATUS == 0) {
             exibirStatusCaixas(stdout, caixas, tempo);
-            printf("\nPressione Q para encerrar.\n");
         }
     }
 
