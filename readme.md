@@ -20,22 +20,75 @@ caixas de atendimento.
 Ao final da execucao, o programa deve gerar um relatorio consolidado da
 atividade realizada durante a simulacao.
 
-## Requisitos Da Simulacao
+# Regras da Simulação (POC)
 
-Conforme definido em `regrasdesimulação.txt`, a versao completa deve:
+> Pode mudar
 
-- Possuir 6 caixas de atendimento.
-- Tornar alguns caixas temporariamente inoperantes de forma aleatoria.
-- Gerar uma pilha de carrinhos com retirada controlada.
-- Criar clientes e listas de compras aleatoriamente.
-- Permitir que clientes percorram prateleiras e entrem em filas.
-- Atender clientes conforme a ordem de chegada.
-- Gerar produtos com EAN, nome, preco, peso e tipo.
-- Organizar produtos por categoria, como alimentos, limpeza e bebidas.
-- Controlar estoque limitado em multiplas prateleiras.
-- Executar a simulacao por no minimo 10 minutos.
-- Gerar um arquivo `.txt` com o resumo final.
-- Considerar a diferenciacao de produtos no relatorio completo.
+## 1. Caixas de atendimento
+
+O supermercado deverá possuir **6 caixas de atendimento**.
+
+Alguns caixas aleatórios devem ficar momentaneamente **inoperantes**.
+
+---
+
+## 2. Pilha de carrinhos
+
+A pilha de carrinhos deve ser gerada de forma randômica.
+
+Deve existir a possibilidade de retirar um carrinho da pilha.
+
+---
+
+## 3. Cliente
+
+O cliente deve conseguir realizar suas compras.
+
+Os dados da lista de compras dos clientes devem ser gerados de forma randômica.
+
+- Deve conseguir usar uma lista de produtos.
+- Entrar na fila para atendimento em um dos caixas disponíveis.
+- Os clientes devem ser atendidos conforme a ordem de chegada à fila.
+
+---
+
+## 4. Resultados da simulação
+
+Ao final da execução, o programa deverá exibir:
+
+- O tempo total gasto na simulação;
+- A quantidade de clientes atendidos por cada caixa;
+- O total de mercadorias processadas em cada caixa;
+- O programa deve gerar um `.txt` com um relatório final da execução;
+- O programa deve rodar por no mínimo **10 minutos**.
+
+---
+
+## 5. Produtos e prateleiras
+
+O produto deve ser gerado aleatoriamente contendo:
+
+- EAN;
+- Nome;
+- Preço;
+- Peso;
+- Tipo.
+
+O relatório deve considerar a diferença de produtos.
+
+### Matrizes de prateleiras
+
+- Cliente deve "andar" pelas prateleiras.
+
+### Estoque de produtos
+
+- Gerar estoque de produtos;
+- Múltiplas prateleiras;
+- Considerar tipo de produto para organização:
+  - Alimento;
+  - Limpeza;
+  - Bebidas;
+- Número limitado de produtos.
 
 ## Funcionalidades Implementadas
 
