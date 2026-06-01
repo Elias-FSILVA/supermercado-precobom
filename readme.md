@@ -6,9 +6,9 @@ Simulador de operacao de um supermercado desenvolvido em linguagem C.
 
 | Alunos |
 | ---  |
-| Bernardo  |
+| Bernardo Francisco Coelho Fernandes  |
 | Elias Felipe da Silva  |
-| Jhardel |
+| Jardhel |
 | Pedro Lucas|
 
 ## Objetivo
@@ -158,6 +158,19 @@ O estado dos caixas aparece periodicamente no terminal. Quando um caixa fica
 inoperante, a mensagem informa que o retorno acontecera em breve, sem expor o
 intervalo aleatorio utilizado internamente.
 
+
+### Testes Isolados
+## Teste pilhas carrinhos
+Para testar o funcionamento independente da estrutura de Carrinhos (Pilha LIFO) sem precisar iniciar toda a simulação do supermercado, utilize os comandos abaixo:
+
+1. Certifique-se de ter a pasta `build` criada no diretório raiz:
+   ```bash
+   mkdir build
+
+2. Compile o arquivo de testes
+gcc tests/test_pilha.c src/pilha_carrinhos.c -Iinclude -o build/test_pilha.exe
+3. Execute o teste gerado:
+.\build\test_pilha.exe
 ## Configuracao
 
 Os valores ajustaveis ficam em `include/config.h`:
