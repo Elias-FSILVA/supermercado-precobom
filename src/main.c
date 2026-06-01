@@ -6,6 +6,7 @@
 #include <windows.h>
 
 #include "caixa.h"
+#include "pilha_carrinhos.h" 
 
 static int encerramentoSolicitado(void) {
     if (!_kbhit()) {
@@ -37,9 +38,16 @@ int main(void) {
     Caixa caixas[NUM_CAIXAS];
     int tempo = 0;
 
+    // NOVO: Declaracao e Inicializacao da Pilha de Carrinhos
+    PilhaCarrinhos pilha;
+    int qtd_carrinhos_inicial = MIN_CARRINHOS_INICIAIS + rand() % (MAX_CARRINHOS_INICIAIS - MIN_CARRINHOS_INICIAIS + 1);
+    inicializarPilha(&pilha, qtd_carrinhos_inicial);
+
     inicializarCaixas(caixas);
 
     printf("Simulacao iniciada. Pressione Q para encerrar.\n");
+    // NOVO: Mostra quantos carrinhos gerou aleatoriamente
+    printf("Foram disponibilizados %d carrinhos no supermercado hoje.\n\n", qtd_carrinhos_inicial); 
 
     while (!encerramentoSolicitado()) {
         Sleep(1000);
@@ -49,6 +57,8 @@ int main(void) {
 
         if (tempo % INTERVALO_EXIBICAO_STATUS == 0) {
             exibirStatusCaixas(stdout, caixas, tempo);
+            exibirStatusPilha(&pilha); // NOVO: Mostra o status da pilha na tela
+            printf("----------------------------------------\n"); // Separador visual
         }
     }
 

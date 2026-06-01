@@ -11,4 +11,9 @@
 
 #define INTERVALO_EXIBICAO_STATUS 1 // Intervalo dos status exibidos na tela
 
+/* --- ADICIONADO PARA OS CARRINHOS --- */
+#define MAX_CARRINHOS 100
+#define MIN_CARRINHOS_INICIAIS 20
+#define MAX_CARRINHOS_INICIAIS 50
+
 #endif
