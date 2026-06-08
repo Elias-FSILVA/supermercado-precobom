@@ -2,8 +2,9 @@
 #define CAIXA_H
 
 #include <stdio.h>
-
 #include "config.h"
+#include "fila.h"       
+#include "cliente.h"    
 
 typedef enum {
     CAIXA_OPERANTE,
@@ -21,6 +22,10 @@ typedef struct {
     int tempo_total_inoperante;
     int clientes_atendidos;
     int produtos_processados;
+
+    Fila fila;                  
+    Cliente cliente_atual;      
+    int tempo_atendimento;      
 } Caixa;
 
 void inicializarCaixas(Caixa caixas[]);
